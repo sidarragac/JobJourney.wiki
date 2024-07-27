@@ -1,4 +1,4 @@
-# Home
+# JobJourney Home
 * [Home](https://github.com/sidarragac/JobJourney/wiki)
 
 ## Deliverables
@@ -7,7 +7,7 @@
 * [Deliverable 3](https://github.com/sidarragac/JobJourney/wiki/Deliverable-3)
 * [Deliverable 4](https://github.com/sidarragac/JobJourney/wiki/Deliverable-4)
 
-## Meeting minutes
+## Meeting Minutes
 > ### 1. Weekly Meetings
 > > * [Weekly 1: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 > > * [Weekly 2: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
@@ -31,3 +31,8 @@
 > > * [Retrospective 2](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 > > * [Retrospective 3](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 > > * [Retrospective 4](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
+
+## Activities
+1. [Product Vision Board](https://github.com/sidarragac/JobJourney/wiki/Producto-Vision-Board)
+
+## Templates
