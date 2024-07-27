@@ -1,4 +1,4 @@
-# JobJourney sidebar
+# Home
 * [Home](https://github.com/sidarragac/JobJourney/wiki)
 
 ## Deliverables
