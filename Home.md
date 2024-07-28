@@ -10,4 +10,4 @@ JobJourney is currently being developed by:
 
 as the main project for Software Engineering and Integrator Project 1 subjects which are part of the [Systems Engineering undergraduate program](https://www.eafit.edu.co/programas-academicos/pregrados/ingenieria-sistemas/plan-estudios/Paginas/inicio.aspx) at [EAFIT University](https://www.eafit.edu.co).
 ***
-### To know more about our process, feel free to navigate through our wiki using the sidebar ➡️.
+### To know more about our desing and development process, feel free to navigate through our wiki using the sidebar ➡️.
