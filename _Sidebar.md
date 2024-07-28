@@ -1,4 +1,4 @@
-# JobJourney Home
+# Home
 * [Home](https://github.com/sidarragac/JobJourney/wiki)
 
 ## Deliverables
