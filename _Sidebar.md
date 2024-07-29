@@ -10,7 +10,7 @@
 ## Meeting Minutes
 > ### 1. Weekly Meetings
 > > * [Weekly 1: 22/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-1:-22‐07‐2024)
-> > * [Weekly 2: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-2:-24-07-2024)
+> > * [Weekly 2: 29/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-2:-29‐07‐2024)
 > > * [Weekly 3: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-3:-24-07-2024)
 > > * [Weekly 4: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-4:-24-07-2024)
 > > * [Weekly 5: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-5:-24-07-2024)
