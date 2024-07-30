@@ -33,6 +33,6 @@
 > > * [Retrospective 4](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 
 ## Activities
-1. [Product Vision Board](https://github.com/sidarragac/JobJourney/wiki/Producto-Vision-Board)
+1. [Product Vision Board](https://github.com/sidarragac/JobJourney/wiki/Product-Vision-Board)
 
 ## Templates
