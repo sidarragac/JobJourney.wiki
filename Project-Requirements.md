@@ -1,7 +1,7 @@
 # Project Requirements
 <table>
     <tr>
-        <th># Requisito</th>
+        <th># Requirement</th>
         <th>Conditions under which a behaviour occurs</th>
         <th>Family of system, systems or part of a system</th>
         <th>The degree of priority</th>
