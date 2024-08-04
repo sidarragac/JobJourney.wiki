@@ -194,7 +194,7 @@
     </tr>
 </table>
 
-# Prioritisation
+# Prioritization
 
 <table>
     <tr>
