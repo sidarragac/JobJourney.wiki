@@ -22,7 +22,7 @@
         <td></td>
         <td>Register using a form</td>
         <td></td>
-        <td>If there's a new user, The JobJourney web application shall provide the user with the ability to   register using a form </td>
+        <td>If there's a new user, The JobJourney web application shall provide the user with the ability to register using a form.</td>
     </tr>
     <tr>
         <td>RF2</td>
@@ -106,7 +106,7 @@
         <td></td>
         <td>Request updates on some steps of the roadmaps</td>
         <td></td>
-        <td>The roadmap system could provide the user with the ability to request updates on some steps of the roadmaps </td>
+        <td>The roadmap system could provide the user with the ability to request updates on some steps of the roadmaps</td>
     </tr>
     <tr>
         <td>RF9</td>
@@ -181,7 +181,7 @@
         <td>The JobJourney web application should bring the user categories to distinguish the the different roadmaps the users request.</td>
     </tr>
     <tr>
-        <td>RNF14</td>
+        <td>RNF1</td>
         <td></td>
         <td>The JobJourney web application</td>
         <td>Should</td>
@@ -198,76 +198,92 @@
 
 <table>
     <tr>
-        <th># Requirement</th>
+        <th>#</th>
+        <th>Requirement</th>
         <th>MoSCow Prioritisation</th>
         <th>Sprint</th>
     </tr>
     <tr>
         <td>RF1</td>
+        <td>If there's a new user, The JobJourney web application shall provide the user with the ability to register using a form.</td>
         <td>M</td>
         <td></td>
     </tr>
     <tr>
         <td>RF2</td>
+        <td>The roadmap system shall provide the user with the ability to register their specific interests and objectives.</td>
         <td>M</td>
         <td></td>
     </tr>
     <tr>
         <td>RF3</td>
+        <td>The roadmap system shall provide the user with the ability to register their specific interests and objectives.</td>
         <td>M</td>
         <td></td>
     </tr>
     <tr>
         <td>RF4</td>
+        <td>The roadmap system shall create a roadmap based on the given information of the user.</td>
         <td>M</td>
         <td></td>
     </tr>
         <td>RF5</td>
+        <td>The roadmap system should add to the roadmap job suggestions the user can take on each step.</td>
         <td>S</td>
         <td></td>
     </tr>
     <tr>
         <td>RF6</td>
+        <td>The roadmap system shall allow the user to visualize the progress of a roadmap.</td>
         <td>M</td>
         <td></td>
     </tr>
         <td>RF7</td>
+        <td>The roadmap system should provide the user with the ability to mark a step as a completed.</td>
         <td>S</td>
         <td></td>
     </tr>
     <tr>
         <td>RF8</td>
+        <td>The roadmap system could provide the user with the ability to request updates on some steps of the roadmaps.</td>
         <td>C</td>
         <td></td>
     </tr>
         <td>RF9</td>
+        <td>The data-analisys system should display by areas of interest, the roadmap completion of other users if and only if they are similar to the user's interest.</td>
         <td>S</td>
         <td></td>
     </tr>
     <tr>
         <td>RF10</td>
+        <td>The roadmap system shall be able to create roadmaps from the response given by LLM models to improve the quality of the provided roadmaps. </td>
         <td>M</td>
         <td></td>
     </tr>
         <td>RF11</td>
+        <td>The roadmap system could bring recommendations based on every specific goal.</td>
         <td>C</td>
         <td></td>
     </tr>
     <tr>
         <td>RF12</td>
+        <td>The data-analisys system should allow to visualize other users roadmaps and progress by filtering some pre-established categories.</td>
         <td>S</td>
         <td></td>
     </tr>
         <td>RF13</td>
+        <td>The roadmap system could provide the user with the ability to build different roadmaps that shows different ways to reach the same goal.</td>
         <td>C</td>
         <td></td>
     </tr>
     <tr>
         <td>RF14</td>
+        <td>The JobJourney web application should bring the user categories to distinguish the the different roadmaps the users request.</td>
         <td>S</td>
         <td></td>
     </tr>
         <td>RNF1</td>
+        <td>The JobJourney web application should be user-friendly, creating a simple UI that explicitly shows where is the user standing at and implementing well labeled buttons.</td>
         <td>S</td>
         <td></td>
     </tr>
