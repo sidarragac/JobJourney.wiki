@@ -31,6 +31,6 @@
 
 ## Activities
 1. [Product Vision Board](https://github.com/sidarragac/JobJourney/wiki/Product-Vision-Board)
-2. [Project Requirements](https://github.com/sidarragac/JobJourney/wiki/Project-Requirements)
+2. [Project Requirements & Prioritization](https://github.com/sidarragac/JobJourney/wiki/Project-Requirements-&-Prioritization)
 
 ## Templates
