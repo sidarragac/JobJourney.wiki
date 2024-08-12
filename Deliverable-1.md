@@ -406,4 +406,4 @@ We have found two main target groups:
 </table>
 
 # 4. Video
-[JobJorney - Delivery 1 video]()
+[JobJorney - Deliverable 1 video](https://youtu.be/Ieh92E0CRNc)
