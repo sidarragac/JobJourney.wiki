@@ -10,4 +10,4 @@ Sprint 1: 20/07 - 16/08. Developed basic product functionalities, including inte
 1. Do the assigned weekly task earlier on the week to have a longer time to ask for feedback and make improvements.
 
 # What should we stop doing?
-1. So far we have had a good cooperative work, as we were able catch up with the course and weekly tasks, even though we started late.
+1. So far we have had a good cooperative and individual work, as we were able catch up with the course and weekly tasks, even though we started late.
