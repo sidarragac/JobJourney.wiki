@@ -34,3 +34,6 @@
 2. [Project Requirements & Prioritization](https://github.com/sidarragac/JobJourney/wiki/Project-Requirements-&-Prioritization)
 3. [Domain Model](https://github.com/sidarragac/JobJourney/wiki/Domain-Model)
 4. [High-Level Desing](https://github.com/sidarragac/JobJourney/wiki/High%E2%80%90Level-Design)
+5. [Data Model](https://github.com/sidarragac/JobJourney/wiki/Data-Model)
+6. [Components Diagram](https://github.com/sidarragac/JobJourney/wiki/Components-Diagram)
+7. [Deployment Diagram](https://github.com/sidarragac/JobJourney/wiki/Deployment-Diagram)
