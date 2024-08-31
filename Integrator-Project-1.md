@@ -12,7 +12,7 @@
 > > * [Weekly 4: 15/08/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-4:-15%E2%80%9008%E2%80%902024)
 > > * [Weekly 5: 22/08/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-5:-22%E2%80%9008%E2%80%902024)
 > > * [Weekly 6: 29/08/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-6:-29%E2%80%9008%E2%80%902024)
-> > * [Weekly 7: 05/08/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-7:-05%E2%80%9009%E2%80%902024)
+> > * [Weekly 7: 05/09/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-7:-05%E2%80%9009%E2%80%902024)
 > > * [Weekly 8: 12/09/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-8:-12%E2%80%9009%E2%80%902024)
 > > * [Weekly 9: 19/09/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-9:-19%E2%80%9009%E2%80%902024)
 > > * [Weekly 10: 26/09/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-10:-26%E2%80%9009%E2%80%902024)
