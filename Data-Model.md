@@ -1,1 +1,1 @@
-![DiagramasArqP1-Modelo de Datos drawio](https://github.com/user-attachments/assets/1c4e499e-3e39-4c73-b1d2-8d3f6f4765a7)
+![DiagramasArqP1-Modelo de Datos](https://github.com/user-attachments/assets/567af3ca-fe7a-4000-b802-0a09af7b455d)
