@@ -1,1 +1,1 @@
-![DiagramasArqP1-Diagrama de Componentes](https://github.com/user-attachments/assets/94839900-b523-4d39-9cd8-a40afaa4a2bf)
+![DiagramasArqP1-Diagrama de Componentes](https://github.com/user-attachments/assets/9d925662-592e-4c5f-9019-0f1fab69afee)
