@@ -1,3 +1,18 @@
+- [1. Architecture \& Data](#1-architecture--data)
+  - [1.1. Deployment Diagram](#11-deployment-diagram)
+  - [1.2. Component Diagram](#12-component-diagram)
+  - [1.3. Data Model](#13-data-model)
+- [2. Mockups](#2-mockups)
+    - [Home](#home)
+    - [Sign In](#sign-in)
+    - [Sign Up](#sign-up)
+    - [Recomendations and Roadmap search](#recomendations-and-roadmap-search)
+    - [Profile](#profile)
+    - [Interest Form](#interest-form)
+    - [Roadmap](#roadmap)
+- [3. Repository](#3-repository)
+- [4. Video](#4-video)
+
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 ![DiagramasArqP1-Modelo de Despliegue drawio](https://github.com/user-attachments/assets/7ad7d81d-c41f-442c-aa41-805466293268)
@@ -21,5 +36,5 @@
 ### Roadmap
 ![Captura de pantalla 2024-09-08 235151](https://github.com/user-attachments/assets/dd8a607d-733f-4def-a8ca-c1ceb09125ad)
 # 3. Repository
-https://github.com/sidarragac/JobJourney
+[JobJourney - Repository](https://github.com/sidarragac/JobJourney)
 # 4. Video
