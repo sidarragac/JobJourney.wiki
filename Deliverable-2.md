@@ -38,3 +38,4 @@
 # 3. Repository
 [JobJourney - Repository](https://github.com/sidarragac/JobJourney)
 # 4. Video
+[JobJourney - Deliverable 2 video](https://youtu.be/Pq_WkpKQfco)
