@@ -13,4 +13,4 @@ Sprint 2: 17/08 - 13/09. Developed a structured data model for the database. A a
 2. Advise the team if there is any change on the database.
 
 # What should we stop doing?
-1. So far we have had a good cooperative and individual work. However, we must record the video earlier, so we don't get catched up by the due date.
+1. So far we have had a good cooperative and individual work. However, we must record the video earlier, so we don't get catched up by the deadline.
