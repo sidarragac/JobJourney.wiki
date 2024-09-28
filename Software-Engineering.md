@@ -1,9 +1,3 @@
-## Deliverables
-* [Deliverable 1](https://github.com/sidarragac/JobJourney/wiki/Deliverable-1)
-* [Deliverable 2](https://github.com/sidarragac/JobJourney/wiki/Deliverable-2)
-* [Deliverable 3](https://github.com/sidarragac/JobJourney/wiki/Deliverable-3)
-* [Deliverable 4](https://github.com/sidarragac/JobJourney/wiki/Deliverable-4)
-
 ## Meeting Minutes
 > ### 1. Weekly Meetings
 > > * [Weekly 1: 22/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-1:-22‐07‐2024)
