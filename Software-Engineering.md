@@ -18,7 +18,7 @@
 > > * [Weekly 16: 24/07/2024](https://github.com/sidarragac/JobJourney/wiki/Weekly-16:-24-07-2024)
 
 > ### 2. Retrospective
-> > * [Retrospective 1](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
+> > * [Retrospective 1](https://github.com/sidarragac/JobJourney/wiki/Retrospective-1-‐-Ingeniería-de-Software)
 > > * [Retrospective 2](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 > > * [Retrospective 3](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
 > > * [Retrospective 4](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
