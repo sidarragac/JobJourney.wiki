@@ -20,7 +20,7 @@
 > ### 2. Retrospective
 > > * [Retrospective 1](https://github.com/sidarragac/JobJourney/wiki/Retrospective-1-‐-Ingeniería-de-Software)
 > > * [Retrospective 2](https://github.com/sidarragac/JobJourney/wiki/Retrospective-2-‐-Ingeniería-de-Software)
-> > * [Retrospective 3](https://github.com/sidarragac/JobJourney/wiki/Meeting-Minutes:-24-07-2024)
+> > * [Retrospective 3](https://github.com/sidarragac/JobJourney/wiki/Retrospective-3-‐-Ingeniería-de-Software)
 
 ## Activities
 1. [Product Vision Board](https://github.com/sidarragac/JobJourney/wiki/Product-Vision-Board)
