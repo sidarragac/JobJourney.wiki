@@ -37,3 +37,4 @@
 5. [Data Model](https://github.com/sidarragac/JobJourney/wiki/Data-Model)
 6. [Components Diagram](https://github.com/sidarragac/JobJourney/wiki/Components-Diagram)
 7. [Deployment Diagram](https://github.com/sidarragac/JobJourney/wiki/Deployment-Diagram)
+8. [UI Components Preparation](https://github.com/sidarragac/JobJourney/wiki/UI-Components-Preparetion)
