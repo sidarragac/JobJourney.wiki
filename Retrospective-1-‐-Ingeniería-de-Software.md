@@ -4,7 +4,7 @@
 3. Reunirse periódicamente para combinar los cambios y estar preparados para solucionar cualquier posible problema.
 
 # ¿Qué deberíamos empezar a hacer?
-1. Optimizar el uso de los tiempos del sprint, creemos que puede haber un mejor desarrollo si aprovechamos mejor el tiempo.
+1. Optimizar el uso de los tiempos del sprint, puede haber un mejor desarrollo si aprovechamos mejor el tiempo.
 
 # ¿Qué deberíamos dejar de hacer?
-1. Hasta ahora hemos tenido un buen trabajo cooperativo e individual, pero necesitamos parar de perder tiempo y dedicarselo mas al proyecto .
+1. Hasta ahora hemos tenido un buen trabajo cooperativo e individual, pero necesitamos parar de perder tiempo y dedicárselo mas al proyecto .
