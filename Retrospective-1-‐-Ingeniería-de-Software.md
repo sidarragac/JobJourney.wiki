@@ -1,11 +1,10 @@
-# What should we keep doing?
-1. Do daily updates on what everyone did the previous day to keep on continue integration.
-2. Work separatelly on different branches and separate functionalities to prevent merge issues.
-3. Meet periodically to combine the changes and be ready to fix any possible issue.
-4. Start working on the requirements during the early stages of the sprint.
+# ¿Qué debemos seguir haciendo?
+1. Hacer actualizaciones diarias sobre lo que hizo cada uno el día anterior para seguir con la integración.
+2. Trabajar por separado en diferentes ramas y funcionalidades separadas para evitar problemas de fusión.
+3. Reunirse periódicamente para combinar los cambios y estar preparados para solucionar cualquier posible problema.
 
-# What should we start doing?
-1. Optimizing the use of the sprint times, there can be a better development if we make better use of the time.
+# ¿Qué deberíamos empezar a hacer?
+1. Optimizar el uso de los tiempos del sprint, creemos que puede haber un mejor desarrollo si aprovechamos mejor el tiempo.
 
-# What should we stop doing?
-1. So far we have had a good cooperative and individual work, but we need to stop wasting time and dedicate more time to the project.
+# ¿Qué deberíamos dejar de hacer?
+1. Hasta ahora hemos tenido un buen trabajo cooperativo e individual, pero necesitamos parar de perder tiempo y dedicarselo mas al proyecto .
