@@ -318,6 +318,8 @@ https://coolors.co/palette/0d1b2a-1b263b-415a77-778da9-e0e1dd
 
 ![image](https://github.com/user-attachments/assets/aaa03009-cd7f-489c-bd51-e19ca091c171)
 
+![image](https://github.com/user-attachments/assets/470581b3-bdc7-471d-b372-11e1a31b6eae)
+
 # 3. Repository
 https://github.com/sidarragac/JobJourney
 
