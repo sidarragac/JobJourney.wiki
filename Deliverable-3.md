@@ -299,10 +299,24 @@
 
 # 2. Corporate Image
 # ISOTIPO
-![logo](https://github.com/user-attachments/assets/4736c10f-0501-408d-a0ba-53dc3a54fb6f =250x)
+![logo](https://github.com/user-attachments/assets/4736c10f-0501-408d-a0ba-53dc3a54fb6f)
 
 # Color Palette
 https://coolors.co/palette/0d1b2a-1b263b-415a77-778da9-e0e1dd
 
 # Slogan
 <p><i>JobJourney: The journey to your dream job.</i></p>
+
+# Screenshots
+![image](https://github.com/user-attachments/assets/3198f4c7-fe67-469b-84b9-736e0e3a4c2e)
+
+![image](https://github.com/user-attachments/assets/949d9df6-58ad-43be-87b7-951f9d276abb)
+
+![image](https://github.com/user-attachments/assets/e1ec0f1e-8ae2-46ca-81a3-b692d703494b)
+
+![image](https://github.com/user-attachments/assets/efbd0757-90f9-4a8a-b978-9086e2a1a5c8)
+
+![image](https://github.com/user-attachments/assets/aaa03009-cd7f-489c-bd51-e19ca091c171)
+
+
+
