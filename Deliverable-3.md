@@ -1,13 +1,22 @@
+- [1. Architecture \& Data](#1-architecture--data)
+  - [1.1. Deployment Diagram](#11-deployment-diagram)
+  - [1.2. Component Diagram](#12-component-diagram)
+  - [1.3. Data Model](#13-data-model)
+- [2. Corporate Image](#2-corporate-image)
+- [3. Repository](#3-repository)
+- [4. Video](#4-video)
+
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 ![DiagramasArqP1-Modelo de Despliegue drawio](https://github.com/user-attachments/assets/7ad7d81d-c41f-442c-aa41-805466293268)
+* No changes done.
 ## 1.2. Component Diagram
 ![DiagramasArqP1-Diagrama de Componentes](https://github.com/user-attachments/assets/01bb0d69-5aad-4f1a-875a-a030f03ec4f5)
 * Added _Like a roadmap_ function to roadmap module. Developed during this sprint.
 * Added _View profile_ function to account module. Developed during this sprint.
 * Added _Add social media_ and _Add profile picture_ functions to account module. Will be developed during the next sprint.
 ## 1.3. Data Model
-![DataModelUpdated](https://github.com/user-attachments/assets/d8119e91-15eb-4c87-9b14-b0cc0e52a99a)
+![DataModelUpdated](https://github.com/user-attachments/assets/e86881fc-e3ad-4499-83e0-e28cf806508b)
 * Added _embeddings_ field to Roadmap model, to keep the embeddings of each roadmap's objective.
 * Added _colors_ field to Interest model, to keep an standart representative color for each interest.
 <h1>Data Dictionary</h1>
@@ -211,7 +220,7 @@
   <tr>
     <td>idUser</td>
     <td>int (NN)</td>
-    <td>Foreign key referencing User(idUser) (who liked the roadmap).</td>
+    <td>Foreign key referencing Person(idUser) (who liked the roadmap).</td>
   </tr>
   <tr>
     <td>idRoadmap</td>
@@ -298,16 +307,16 @@
 </table>
 
 # 2. Corporate Image
-# ISOTIPO
+* ISOTIPO
 ![logo](https://github.com/user-attachments/assets/4736c10f-0501-408d-a0ba-53dc3a54fb6f)
 
-# Color Palette
+* Color Palette
 https://coolors.co/palette/0d1b2a-1b263b-415a77-778da9-e0e1dd
 
-# Slogan
+* Slogan
 <p><i>JobJourney: The journey to your dream job.</i></p>
 
-# Screenshots
+* Screenshots
 ![image](https://github.com/user-attachments/assets/3198f4c7-fe67-469b-84b9-736e0e3a4c2e)
 
 ![image](https://github.com/user-attachments/assets/949d9df6-58ad-43be-87b7-951f9d276abb)
@@ -320,8 +329,8 @@ https://coolors.co/palette/0d1b2a-1b263b-415a77-778da9-e0e1dd
 
 ![image](https://github.com/user-attachments/assets/470581b3-bdc7-471d-b372-11e1a31b6eae)
 
-![image](https://github.com/user-attachments/assets/b984b7b1-6c24-4528-8d7d-89c6effd834e)
-
+![imagen](https://github.com/user-attachments/assets/00dace38-d412-4805-abf2-bcfb487d441c)
 # 3. Repository
-https://github.com/sidarragac/JobJourney
-
+[JobJourney - Repository](https://github.com/sidarragac/JobJourney)
+# 4. Video
+[JobJourney - Deliverable 3 video](https://youtu.be/Ak5td71fV7M)
