@@ -21,23 +21,24 @@
 <th>Improvement implementation</th>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Too much text in screen when showing the roadmap.</td>
+<td>Using modals may help not stacking a bunch of text in the screen at the same time. A modal for each step containing the checkpoints, study material and job suggestion.</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Brief explanation could be added in the interest selection form, to inform the user the purpose of selecting the interests.</td>
+<td>...</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Register form camps delete after making a mistake, it’s tedious to fill it in all over again.</td>
+<td>Send back the data that the user already entered back to the template so it´s pre filled when the user retries to fill the form. Adding a visual indicator showing that the password and password confirmation match may also be helpful.</td>
+<td>Yes</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td>The whole web app looks monochrome, black and white.</td>
+<td>Add blue tittles and headers according to the selected color palette. Adding some unique color to each interest and display it (in a tag) when showing a list of roadmaps can make the explore section, analytics and user profile look more colorful.</td>
+<td>Yes</td>
 </tr>
 </table>
 
