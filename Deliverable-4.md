@@ -6,6 +6,7 @@
 <th>Developed</th>
 </tr>
 </table>
+
 # 2. Infographic
 
 # 3. System design
