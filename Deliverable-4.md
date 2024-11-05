@@ -1,5 +1,11 @@
 # 1. Project requirements
-
+<table>
+<tr>
+<th>Requirement identifier</th>
+<th>Requirement</th>
+<th>Developed</th>
+</tr>
+</table>
 # 2. Infographic
 
 # 3. System design
@@ -37,7 +43,7 @@
 </tr>
 <tr>
 <td>The whole web app looks monochrome, black and white.</td>
-<td>Add blue tittles and headers according to the selected color palette. Adding some unique color to each interest and display it (in a tag) when showing a list of roadmaps can make the explore section, analytics and user profile look more colorful.</td>
+<td>Add blue titles and headers according to the selected color palette. Adding some unique color to each interest and display it (in a tag) when showing a list of roadmaps can make the explore section, analytics and user profile look more colorful.</td>
 <td>Yes</td>
 </tr>
 </table>
