@@ -15,10 +15,10 @@
 ![DiagramasArqP1-Modelo de Despliegue drawio](https://github.com/user-attachments/assets/7ad7d81d-c41f-442c-aa41-805466293268)
 
 ## 3.2. Component Diagram
-![DiagramasArqP1-Diagrama de Componentes](https://github.com/user-attachments/assets/01bb0d69-5aad-4f1a-875a-a030f03ec4f5)
+![DiagramasArqP1-Diagrama de Componentes drawio](https://github.com/user-attachments/assets/38be945b-e8eb-4142-a82f-d1a54ed3e704)
 
 ## 3.3. Data Model
-![DataModelUpdated](https://github.com/user-attachments/assets/e86881fc-e3ad-4499-83e0-e28cf806508b)
+![Data model](https://github.com/user-attachments/assets/284eab14-9240-4662-9723-515a4e251c63)
 
 # 4. Usability analysis
 <table>
@@ -34,8 +34,8 @@
 </tr>
 <tr>
 <td>Brief explanation could be added in the interest selection form, to inform the user the purpose of selecting the interests.</td>
-<td>...</td>
-<td></td>
+<td>Add a description in the interest selection form mentioning the purpose of the selected interests.</td>
+<td>Yes</td>
 </tr>
 <tr>
 <td>Register form camps delete after making a mistake, it’s tedious to fill it in all over again.</td>
