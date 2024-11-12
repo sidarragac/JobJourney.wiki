@@ -154,6 +154,8 @@
 </table>
 
 # 2. Infographic
+![Green Illustrative Building Relationships with Customers Infographic](https://github.com/user-attachments/assets/62d19354-405b-40da-848c-2880461049d7)
+
 
 # 3. System design
 
