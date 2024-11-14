@@ -205,3 +205,4 @@ The job suggestions provided in each step of the roadmap aren´t very specific. 
 # 6. Repository
 [JobJourney - Repository](https://github.com/sidarragac/JobJourney)
 # 7. Video
+[JobJourney - Deliverable 4 Video](https://youtu.be/uMy2189TVzk)
